@@ -190,6 +190,7 @@ module Rabbit
           data = surface.data
           @current_slint_image = Slint::Image.from_cairo_argb32(w, h, data, stride)
           $stderr.puts "EXPORT: slide=#{@canvas.current_index} #{w}x#{h} frame=#{@slint_frame_idx}"
+          @container.force_repaint if @container
         end
 
         def draw(widget)

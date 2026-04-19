@@ -14,7 +14,7 @@ export component RabbitWindow inherits Window {
     // repaint-tick increments every 50ms, forcing Image.source to re-evaluate
     // get-slide-image() on every tick.
     property <int> repaint-tick: 0;
-    callback get-slide-image() -> image;
+    pure callback get-slide-image() -> image;
     Timer {
         interval: 50ms;
         running: true;
