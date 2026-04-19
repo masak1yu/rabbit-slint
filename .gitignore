@@ -1,0 +1,14 @@
+vendor/bundle/
+*.gem
+*.rbc
+/.config
+/coverage/
+/InstalledFiles
+/pkg/
+/spec/reports/
+/test/tmp/
+/test/version_tmp/
+/tmp/
+.tmp/
+.bundle/
+.byebug_history

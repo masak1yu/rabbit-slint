@@ -1,0 +1,10 @@
+#!/usr/bin/env ruby
+# -*- coding: utf-8 -*-
+
+$LOAD_PATH.unshift File.expand_path("../lib", __dir__)
+
+slint_ruby_lib = File.expand_path("../../slint-ruby/lib", __dir__)
+$LOAD_PATH.unshift(slint_ruby_lib) if Dir.exist?(slint_ruby_lib) && !$LOAD_PATH.include?(slint_ruby_lib)
+
+require "rabbit/command/rabbit"
+exit(Rabbit::Command::Rabbit.run(*ARGV))
